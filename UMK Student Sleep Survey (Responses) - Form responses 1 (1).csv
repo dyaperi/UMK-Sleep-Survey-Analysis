@@ -1,0 +1,35 @@
+Timestamp,Where do you stay now?  ,Your faculty / programme  ,Is the sleep during a weekday or weekend?  ,What is your age? (17 - 40),Q1. How good was your sleep last night?  ,Q2. What time did you go to sleep last night?  (Example; 22:00),Q3. What time did you wake up today?   (Example; 07:00),"Q4.  In the last 1 hour before you sleep, how many minutes did you use your phone/screen? (0-60)",Q5. Did you take a nap yesterday?  ,Q6. What is your total study hours yesterday?,Q7. Did you eat a heavy meal within 2 hours before sleep?  ,Q8.  How many cup(s) did you drink caffeine yesterday? ,Q9.  Did you exercise yesterday? ,How heavy was your exercise yesterday? ,Q10. How noisy was your room when you tried to sleep? ,Q11. What is your stress/pressure level yesterday?
+14/01/2026 09:02:48,Outside campus (rent house/room),FSDK,Weekday (Sunday–Thursday),23,9,23:00:00,07:00:00,0,No,4,No,0,yes,2,1,1
+14/01/2026 12:22:48,With family,FSDK,Weekday (Sunday–Thursday),25,5,03:00:00,09:00:00,45,No,7,No,1,no,,1,5
+14/01/2026 12:59:51,Hostel UMK,FSDK,Weekday (Sunday–Thursday),22,3,01:00:00,06:00:00,60,Yes,6,Yes,3,no,,5,8
+14/01/2026 13:01:16,With family,FSDK,Weekend (Saturday–Friday),23,10,23:00:00,06:00:00,0,No,0,No,0,yes,3,2,0
+14/01/2026 13:03:00,Outside campus (rent house/room),FSDK,Weekend (Saturday–Friday),21,4,01:00:00,07:00:00,60,No,6,No,1,no,,3,8
+14/01/2026 13:36:03,Outside campus (rent house/room),FSDK,Weekend (Saturday–Friday),23,5,00:30:00,04:30:00,60,Yes,2,No,3,no,,2,5
+14/01/2026 13:40:10,Hostel UMK,FHKP,Weekend (Saturday–Friday),21,9,23:00:00,06:45:00,30,Yes,4,No,0,yes,2,1,1
+14/01/2026 13:57:20,Outside campus (rent house/room),FSDK,Weekday (Sunday–Thursday),22,6,04:00:00,13:00:00,60,No,9,No,0,no,,1,6
+14/01/2026 14:30:46,Hostel UMK,FHKP,Weekend (Saturday–Friday),21,8,01:30:00,06:30:00,30,No,4,No,0,no,,2,1
+14/01/2026 14:38:02,Hostel UMK,FHKP,Weekday (Sunday–Thursday),21,10,22:45:00,04:30:00,15,Yes,6,No,0,no,,2,3
+14/01/2026 14:39:32,Outside campus (rent house/room),FKP,Weekday (Sunday–Thursday),22,1,06:00:00,07:00:00,60,Yes,12,No,1,no,,4,10
+14/01/2026 15:36:17,With family,FSDK,Weekday (Sunday–Thursday),22,5,01:00:00,05:30:00,30,Yes,6,Yes,0,no,,2,7
+14/01/2026 16:01:24,With family,FHKP,Weekday (Sunday–Thursday),22,9,23:30:00,08:00:00,10,Yes,5,Yes,0,yes,5,2,1
+14/01/2026 16:16:34,Hostel UMK,FHKP,Weekend (Saturday–Friday),21,2,23:00:00,06:30:00,0,No,6,No,0,no,,3,5
+14/01/2026 18:19:35,With family,FSDK,Weekday (Sunday–Thursday),23,10,04:00:00,10:00:00,60,Yes,3,No,0,no,,1,10
+14/01/2026 18:20:58,With family,FSDK,Weekend (Saturday–Friday),22,8,00:00:00,06:00:00,60,Yes,5,Yes,3,no,,3,5
+17/01/2026 08:39:36,Outside campus (rent house/room),FSDK,Weekend (Saturday–Friday),22,8,00:00:00,06:00:00,30,No,3,No,0,yes,2,2,2
+17/01/2026 20:23:29,Outside campus (rent house/room),FSDK,Weekend (Saturday–Friday),23,8,00:00:00,06:00:00,30,Yes,3,No,0,yes,2,2,4
+18/01/2026 16:02:21,Hostel UMK,FSDK,Weekday (Sunday–Thursday),25,1,04:00:00,08:00:00,30,Yes,5,No,0,no,,1,4
+18/01/2026 16:07:03,Outside campus (rent house/room),FSDK,Weekday (Sunday–Thursday),23,1,05:30:00,08:00:00,30,Yes,5,Yes,0,no,,1,10
+18/01/2026 16:43:03,Outside campus (rent house/room),FKP,Weekend (Saturday–Friday),22,10,00:00:00,07:30:00,10,Yes,7,No,0,yes,2,2,7
+18/01/2026 17:28:09,Outside campus (rent house/room),FSDK,Weekend (Saturday–Friday),23,7,00:30:00,09:00:00,30,No,5,Yes,0,no,,2,5
+19/01/2026 15:18:48,Hostel UMK,FSDK,Weekday (Sunday–Thursday),23,5,02:00:00,08:00:00,60,Yes,5,No,0,no,,2,7
+19/01/2026 15:18:49,Hostel UMK,FSDK,Weekday (Sunday–Thursday),23,5,02:00:00,08:00:00,60,Yes,6,No,0,no,,2,7
+20/01/2026 03:08:23,Outside campus (rent house/room),FSDK,Weekend (Saturday–Friday),22,10,22:00:00,06:30:00,60,Yes,1,No,0,no,,3,5
+21/01/2026 10:29:23,With family,FSDK,Weekday (Sunday–Thursday),24,3,01:00:00,04:00:00,60,Yes,10,Yes,4,no,,4,10
+21/01/2026 10:31:11,Hostel UMK,FHKP,Weekend (Saturday–Friday),21,3,01:30:00,04:00:00,60,Yes,6,Yes,3,no,,5,8
+21/01/2026 10:32:41,Outside campus (rent house/room),FSDK,Weekday (Sunday–Thursday),22,8,00:00:00,06:00:00,20,No,3,No,1,yes,4,1,3
+21/01/2026 10:33:54,Hostel UMK,FSDK,Weekend (Saturday–Friday),22,5,01:00:00,06:00:00,60,No,5,No,2,yes,2,5,6
+21/01/2026 10:34:15,With family,FKP,Weekend (Saturday–Friday),22,3,06:30:00,12:00:00,40,Yes,4,Yes,1,yes,4,3,8
+21/01/2026 10:35:30,Hostel UMK,FSDK,Weekend (Saturday–Friday),23,3,01:00:00,05:00:00,60,Yes,7,Yes,3,yes,1,5,9
+21/01/2026 10:36:41,Hostel UMK,FSDK,Weekend (Saturday–Friday),21,4,01:00:00,05:30:00,60,Yes,6,No,2,no,,4,9
+21/01/2026 10:53:29,Outside campus (rent house/room),FHKP,Weekend (Saturday–Friday),25,9,23:00:00,06:00:00,30,Yes,3,No,1,no,,3,5
+21/01/2026 17:47:33,Hostel UMK,FKP,Weekday (Sunday–Thursday),22,3,02:30:00,04:00:00,60,Yes,6,Yes,3,no,,5,8
